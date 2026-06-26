@@ -1,0 +1,65 @@
+/* 
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+h1{
+    color: rgba(24, 80, 94, 0.863);
+    text-align:left;
+    line-height: 2.5;
+    font-size: 50px;
+    font-weight: 400;
+    text-transform: uppercase;
+    font-family: "Henny Penny", system-ui;
+}
+h2,h3,h4,h5,h6{
+    font-family: "Henny Penny", system-ui;
+
+
+
+
+}
+.seksioni1{
+    background-color: #1f202057;
+    padding: 30px;
+    margin-top: 300px;
+    border-radius: 74px;
+    border: 1px solid #63b98a;
+ */
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+h1{
+    color: rgba(24, 80, 94, 0.863);
+    text-align:left;
+    line-height: 2.5;
+    font-size: 50px;
+    font-weight: 400;
+    text-transform: uppercase;
+    font-family: "Henny Penny", system-ui;
+}
+h2,h3,h4,h5,h6{
+    font-family: "Henny Penny", system-ui;
+
+
+
+
+}
+.seksioni1{
+    background-color: #1f202057;
+    padding: 30px;
+    margin-top: 300px;
+    border-radius: 74px;
+    border: 1px solid #63b98a;
+}
+
+.about{
+    padding-top:6%;
+}
+
+.slider{
+    height:400px;
+}
+.carousel{
+    display:none!important;
+}
+
+.navbar{
+    background-color: #ebc7c6;
+    padding: 20px!important;
+}
